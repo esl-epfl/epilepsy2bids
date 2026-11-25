@@ -14,6 +14,7 @@ Currently, the following datasets are supported:
 - [KULeuven SeizeIT1](https://doi.org/10.48804/P5Q0OJ)
 - [Siena Scalp EEG Database v1.0.0](https://doi.org/10.13026/s309-a395)
 - [TUH EEG Seizure Corpus](https://isip.piconepress.com/projects/nedc/html/tuh_eeg/)
+- Vienna Scalp EEG Dataset (Koren et al., *Epilepsia* 2021)
 
 ## Installation
 
@@ -41,6 +42,22 @@ The primary function of `epilepsy2bids` is to convert EEG dataset to BIDS by cal
 from epilepsy2bids.bids.chbmit.convert2bids import convert
 
 convert(root: Path, outDir: Path)
+```
+
+For the Vienna Scalp EEG dataset (local read-only `.TRC` input):
+
+```bash
+# 2-subject pilot test
+python -m epilepsy2bids.bids.vienna.convert2bids \
+    --input-dir /path/to/vienna/raw \
+    --output-dir /path/to/vienna/bids_pilot \
+    --subjects 1 13
+
+# Full dataset conversion (resumes automatically by default)
+python -m epilepsy2bids.bids.vienna.convert2bids \
+    --input-dir /path/to/vienna/raw \
+    --output-dir /path/to/vienna/bids \
+    --continue-on-error
 ```
 
 In addition, the library provides the `Eeg` and `Annotation` classes that be used to manipulate EEG recordings.

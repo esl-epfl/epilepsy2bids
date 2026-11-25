@@ -1,0 +1,15 @@
+{
+  "Name": "BIDS Vienna Scalp EEG Database",
+  "BIDSVersion": "1.8.0",
+  "HEDVersion": "score_1.1.0",
+  "DatasetType": "raw",
+  "License": "",
+  "Authors": [
+    "Johannes Koren",
+    "Sebastian Hafner",
+    "Moritz Feigl",
+    "Christoph Baumgartner"
+  ],
+  "HowToAcknowledge": "Koren J, Hafner S, Feigl M, Baumgartner C. Systematic analysis and comparison of commercial seizure-detection software. Epilepsia. 2021;62(2):426-438.",
+  "DatasetDOI": ""
+}
