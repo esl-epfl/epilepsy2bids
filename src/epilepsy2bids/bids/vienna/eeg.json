@@ -1,0 +1,14 @@
+{
+    "EEGReference": "Common Average",
+    "SamplingFrequency": $fs,
+    "PowerLineFrequency": 50,
+    "Manufacturer": "Micromed",
+    "EEGChannelCount": $channels,
+    "EEGPlacementScheme": "10-20",
+    "HardwareFilters": "n/a",
+    "RecordingType": "discontinuous",
+    "RecordingDuration": $duration,
+    "TaskName": "$task",
+    "TaskDescription": "Long-term scalp video-EEG monitoring for seizure detection at the Department of Neurology, Clinic Hietzing, Vienna.",
+    "InstitutionName": "Clinic Hietzing, Vienna"
+}
